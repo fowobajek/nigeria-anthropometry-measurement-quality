@@ -1,0 +1,11 @@
+data/
+output/
+results/
+.Rproj.user/
+.Rhistory
+.DS_Store
+*.sav
+*.SAV
+*.rds
+*.RData
+*.zip
